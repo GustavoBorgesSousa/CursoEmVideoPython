@@ -1,0 +1,6 @@
+frase = str(input('Digite uma frase :')).strip()
+frase_upper = frase.upper()
+letra_a = frase_upper.count('A')
+primeria_a = (frase_upper.find('A')+1)
+ultima_a = (frase_upper.rfind('A')+1)
+print(f'A letra "a" aparece {letra_a} vezes, a primeira vez que aparece é na posição {primeria_a} e a ultima aparição é {ultima_a} ')

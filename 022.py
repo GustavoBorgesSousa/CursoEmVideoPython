@@ -1,0 +1,7 @@
+nome = input('Qual o seu nome completo? ').strip()
+primeiro_nome = nome.split()
+nome_sem_espaco =  nome.replace(' ', '')
+print('seu nome todo maiusculo {}'.format(nome.upper()))
+print('seu nome todo minusculo {}'.format(nome.lower()))
+print('seu nome tem {} letras' .format(len(nome_sem_espaco)) )
+print(f'seu primeiro nome tem ', len(primeiro_nome[0]) , 'letras')
